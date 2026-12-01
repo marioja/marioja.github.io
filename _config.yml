@@ -24,6 +24,8 @@ twitter_username: mfj
 github_username: marioja
 minimal_mistakes_skin: mario
 search: true
+# Default social-preview image (og:image / twitter:image); must stay a JPG/PNG, not SVG.
+og_image: /assets/images/IMG_3198-square.jpg
 
 # Build settings
 markdown: kramdown
@@ -71,7 +73,7 @@ plugins:
 
 author:
   name   : "Mario Jauvin"
-  avatar : "/assets/images/IMG_3198-square.jpg"
+  avatar : "/assets/images/avatar.svg"   # photo is shown on hover, see assets/css/main.scss
   bio    : "Writing since 2006 about computer and network performance, Java development, VoIP and photography."
   links:
     - label: "Website"
