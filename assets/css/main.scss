@@ -144,3 +144,44 @@ input, textarea, select {
 .social-icons .fa-square-github {
   color: $ice;
 }
+
+/* Author avatar: generated SVG by default, the real photo fades in on hover/focus.
+   The theme renders <div class="author__avatar"><a><img></a></div>. */
+.author__avatar a {
+  display: inline-block;   /* shrink-wrap to the image so the overlay matches it exactly */
+  line-height: 0;          /* no baseline gap under the img */
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    border-radius: 50%;
+    background: url("{{ '/assets/images/IMG_3198-square.jpg' | relative_url }}") center / cover no-repeat;
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.35s ease;
+
+    /* large screens: the theme gives the img 5px padding + 1px border; keep that ring visible */
+    @include breakpoint($large) {
+      top: 6px;
+      right: 6px;
+      bottom: 6px;
+      left: 6px;
+    }
+  }
+
+  &:hover::after,
+  &:focus-visible::after {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .author__avatar a::after {
+    transition: none;
+  }
+}
