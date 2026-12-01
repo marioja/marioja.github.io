@@ -1,12 +1,12 @@
 <link rel="icon" type="image/svg+xml" href="{{ '/favicon.svg' | relative_url }}">
 {%- comment -%}
   Extra social-preview tags. The theme already writes og:image; these add what Teams/X can use.
-  Width/height (1200x630, assets/images/og-image.jpg) describe site.og_image only, so they are skipped for pages that
+  Width/height (1485x1485) describe site.og_image only, so they are skipped for pages that
   set their own image in front matter.
 {%- endcomment -%}
 {%- unless page.header.og_image or page.header.overlay_image or page.header.image or page.header.teaser or page.image %}
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1485">
+<meta property="og:image:height" content="1485">
 <meta property="og:image:type" content="image/jpeg">
 {%- endunless %}
-<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:card" content="summary">

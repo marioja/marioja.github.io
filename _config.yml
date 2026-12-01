@@ -25,7 +25,7 @@ github_username: marioja
 minimal_mistakes_skin: mario
 search: true
 # Default social-preview image (og:image / twitter:image); must stay a JPG/PNG, not SVG.
-og_image: /assets/images/og-image.jpg
+og_image: /assets/images/IMG_3198-square.jpg
 
 # Build settings
 markdown: kramdown
